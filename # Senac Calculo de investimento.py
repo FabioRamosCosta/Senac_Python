@@ -10,4 +10,4 @@ if __name__ == "__main__":
 
     print(f"Calculo de juros simples:{valor}")
     print("alterei")
-    
+    print("#" * 20)
