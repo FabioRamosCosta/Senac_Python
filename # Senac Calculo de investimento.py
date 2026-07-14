@@ -8,6 +8,6 @@ if __name__ == "__main__":
     meses = int(input("informe a quantidade de meses ?"))
     valor = (capital + (capital* taxa * meses))
 
-    print(f"Calculo de juros simples:{valor}")
+    print(f"Calculo de juros simples:{valor:.4f}")
     print("alterei")
     print("#" * 20)
